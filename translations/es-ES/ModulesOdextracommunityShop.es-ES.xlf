@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="od_extracommunity" source-language="en" target-language="es-ES" datatype="plaintext">
+    <body>
+      <trans-unit id="aviso_checkout_1">
+        <source>To ensure the fastest delivery of your order, please provide your ID number, company tax ID, or passport number.</source>
+        <target>Para poder enviar su pedido con la mayor rapidez, necesitamos que nos proporcione su número identificador, número de compañía o número de pasaporte.</target>
+        <note>Context: Checkout warning message</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

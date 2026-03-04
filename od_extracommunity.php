@@ -13,12 +13,13 @@ class Od_Extracommunity extends Module
         $this->author = 'Lucas Méndez García';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = [
-            'min' => '8.0.0',
-            'max' => '9.99.99'
+            'min' => '8.1.7',
+            'max' => '8.1.7'
         ];
         $this->bootstrap = true;
         parent::__construct();
-        $this->displayName = $this->trans('Extracommunity module', [], 'Modules.Extracommunity.Admin');
+        $this->displayName = $this->trans('Extracommunity', [], 'Modules.Odextracommunity.Admin');
+        $this->description = $this->trans('Displays a warning to international customers about the need for ID/Passport numbers.', [], 'Modules.Odextracommunity.Admin');
     }
 
     public function install(): bool
@@ -40,6 +41,11 @@ class Od_Extracommunity extends Module
     public function uninstall(): bool
     {
         return parent::uninstall();
+    }
+
+    public function isUsingNewTranslationSystem(): bool
+    {
+        return true;
     }
 
     /**
